@@ -21,6 +21,20 @@ class Round extends Model
         'multiplier',
     ];
 
+    protected $casts = [
+        'id' => 'integer',
+        'game_id' => 'integer',
+        'dealer_index' => 'integer',
+        'score_1' => 'integer',
+        'score_2' => 'integer',
+        'score_3' => 'integer',
+        'score_4' => 'integer',
+        'score_5' => 'integer',
+        'multiplier' => 'integer',
+        'created_at' => 'datetime',
+        'updated_at' => 'datetime',
+    ];
+
     // Een ronde hoort altijd bij een spel
     public function game()
     {
